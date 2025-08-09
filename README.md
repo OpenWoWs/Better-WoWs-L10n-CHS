@@ -1,0 +1,1 @@
+# Better-WoWs-L10n-CHS
